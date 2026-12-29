@@ -1,0 +1,144 @@
+
+/* --- ESTILOS GENERALES --- */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f6f9; 
+    color: #333;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    color: #2c3e50; 
+}
+
+a {
+    transition: all 0.3s ease;
+}
+
+/* --- ESTILOS PARA LA BARRA DE NAVEGACIÓN --- */
+.navbar-default {
+    background-color: #ffffff;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); 
+    padding: 10px 0;
+}
+
+.navbar-default .navbar-brand {
+    color: #0056b3 !important; 
+    font-weight: 700;
+    font-size: 24px;
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar-default .navbar-nav > li > a {
+    color: #555 !important;
+    font-weight: 500;
+}
+
+.navbar-default .navbar-nav > li > a:hover {
+    color: #0056b3 !important;
+}
+
+/* --- ESTILOS PARA LOS CONTAINERS --- */
+.well {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 12px; 
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    padding: 30px;
+    margin-top: 30px;
+}
+
+/* --- ESTILOS PARA LOS FORMULARIOS --- */
+.form-control {
+    height: 45px;
+    border-radius: 8px;
+    border: 1px solid #e1e1e1;
+    box-shadow: none;
+    background-color: #fcfcfc;
+}
+
+.form-control:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.1); 
+}
+
+label {
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+/* --- ESTILOS PARA LOS BOTONES --- */
+.btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #0056b3 0%, #004494 100%);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+}
+
+/* --- ESTILOS PARA LA AGENDA Y LOS SLOTS --- */
+#slots-container .btn {
+    margin: 5px;
+    border-radius: 50px; 
+    font-size: 14px;
+}
+
+#slots-container .btn-success {
+    background: #e3f2fd; 
+    color: #0056b3;
+    border: 1px solid #0056b3;
+}
+
+#slots-container .btn-success:hover {
+    background: #0056b3;
+    color: #fff;
+}
+
+#slots-container .btn-danger.disabled {
+    background-color: #f5f5f5;
+    color: #ccc;
+    border: 1px solid #ddd;
+    opacity: 1;
+}
+
+/* --- ESTILOS PARA LISTADO DE CITAS --- */
+.list-group-item {
+    border: none;
+    border-left: 5px solid #0056b3; 
+    margin-bottom: 10px;
+    border-radius: 8px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    padding: 20px;
+}
+
+.list-group-item-heading {
+    color: #0056b3;
+    font-weight: 600;
+}
+
+/* --- ESTILO ALERTA --- */
+.alerta_error {
+    font-size: 0.85em;
+    color: #e74c3c;
+    margin-top: 5px;
+    font-weight: 500;
+}
